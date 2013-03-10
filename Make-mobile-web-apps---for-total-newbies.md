@@ -27,7 +27,7 @@ Repeat after me: Models, templates and views. Oops. Do it gain: Models, Models, 
 
 ## App network
 
-Note: words that start with capital letters, such as Artist or Potato or Potato (alternate pronunciation), usually refer to models. Occasionally they refer to the beginning of a sentence.
+_Note: words that start with capital letters, such as Artist or Potato or Potato (alternate pronunciation), usually refer to models. Occasionally they refer to the beginning of a sentence._
 
 Building an app from scratch has never been easier, but sometimes you can make something great by tying a bow on an already great thing. A toaster is great, but a toaster with a bowtie? Legendary. We call such apps "remixes."
 
