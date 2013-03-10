@@ -31,7 +31,7 @@ _Note: words that start with capital letters, such as Artist or Potato or Potato
 
 Building an app from scratch has never been easier, but sometimes you can make something great by tying a bow on an already great thing. A toaster is great, but a toaster with a bowtie? Legendary. We call such apps "remixes."
 
-### Remixes:
+### Remixes
 
 Let's say someone (like me) made an app that organizes music into Albums, Artists and Tracks.
 Now someone (like you) has an idea for an app that allows people to create and share Playlists and see which playlists are the most popular. 
@@ -49,7 +49,7 @@ Your first remix app may only take you a few minutes to make. The key is to find
 
 Remixes are great, but your juices can't be contained in such a small vessel, so on to Reactors.
 
-### Reactors:
+### Reactors
 
 Toasters are awesome, but how cool would it be if every time your toast popped out, your taxes did themselves?
 
