@@ -1,7 +1,7 @@
 ## Inception
 You have an idea for a new Facebook, you see the mobile app economy creating 500K jobs and becoming a $30B industry with a 60% yearly growth, you feel your inner Zuck rising, but you gulp up another Prozac and do, well ... nothing great. Despair not. I will show you how to use a breakthrough new system called Urbien to create a professional mobile app using just the browser, and .. launch it for free, you heard it. All you need to learn is how to make models. Models are a hackerspeak for common concepts, like people, products, places, businesses, orders. In this course you will learn how to formally describe 'an Order for a Product placed to a Business by a Person at a Place' which makes for a full featured e-commerce app, built in 20 lines.
 
-## Making, scratch that, faking your first mobile app
+## Making... scratch that, _faking_ your first mobile app
 
 Making an app is hard. Making a meaningful mobile apps is insanely hard, even for a professional developer. But you lucked out. Get off that lazy bench, and go do your exercises. Soon, oh so very soon, you will see your app on iPhone or an Android phone. 
 
