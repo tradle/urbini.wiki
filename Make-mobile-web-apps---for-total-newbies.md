@@ -25,10 +25,9 @@ Each app has 3 key components: Models, Templates, Views.
 
 Repeat after me: Models, templates and views. Oops. Do it gain: Models, Models, Models. These 3 Ms are critical for your app to operate. yet for it to succeed the main ingredient is to establish connections to other apps. Having a phone is good, but it is a bit more useful if you can call someone, n'est-ce pas?
 
-### App network
-App Network
+## App network
 
-Note: words that start with capital letters, such as Artist or Potato or Potato (alternate pronunciation), usually refer to models
+Note: words that start with capital letters, such as Artist or Potato or Potato (alternate pronunciation), usually refer to models. Occasionally they refer to the beginning of a sentence.
 
 Building an app from scratch has never been easier, but sometimes you can make something great by tying a bow on an already great thing. A toaster is great, but a toaster with a bowtie? Legendary. We call such apps "remixes."
 
