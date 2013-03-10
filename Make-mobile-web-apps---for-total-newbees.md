@@ -23,4 +23,6 @@ Each app has several key components:
 3. **Views**.
 4. **Menu**.
 
-These all seem critical, for app's to operate. But to Which Like on Facebook
+These things are critical for your app to operate. But for it to succeed the main ingredient is to establish connections to other apps. Having a phone is good, but it is a bit more useful if you can call someone, n'est-ce pas?
+
+### App network
