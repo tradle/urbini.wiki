@@ -52,6 +52,8 @@ Remixes are great, but your juices can't be contained in such a small vessel, so
 
 ### Reactors:
 
+Toasters are awesome, but how cool would it be if every time your toast popped out, your taxes did themselves?
+
 Let's say someone (like me) made an app that helps people keep track of their fitness. I let people track Runs, Weightlifting, Extreme Typing, etc.
 
 Now someone (like you) has an idea for an app that monitors a person's calorie intake and expendature. You (rightly) think that no one wants to enter the same data 10 times into 10 apps. When they enter a Run in the Fitness app, they probably don't want to go to their "To Calories or Not to Calories" app (you should really reconsider that title btw), and enter that Run in again.
