@@ -26,3 +26,36 @@ Each app has 3 key components: Models, Templates, Views.
 Repeat after me: Models, templates and views. Oops. Do it gain: Models, Models, Models. These 3 Ms are critical for your app to operate. yet for it to succeed the main ingredient is to establish connections to other apps. Having a phone is good, but it is a bit more useful if you can call someone, n'est-ce pas?
 
 ### App network
+App Network
+
+Note: words that start with capital letters, such as Artist or Potato or Potato (alternate pronunciation), usually refer to models
+
+Building an app from scratch has never been easier, but sometimes you can make something great by tying a bow on an already great thing. A toaster is great, but a toaster with a bowtie? Legendary. We call such apps "remixes."
+
+Remixes:
+
+Let's say someone (like me) made an app that organizes music into Albums, Artists and Tracks.
+Now someone (like you) has an idea for an app that allows people to create and share Playlists and see which playlists are the most popular. 
+Maybe this app will help people scope out brilliant DJs. 
+Maybe this app will be a variant of a shopping cart for music, and users will be able to buy a Playlist of songs as opposed to an Album.
+Maybe this app will help people discover new artists by tagging on 1 additional (free) track from a new artist for every playlist you make.
+
+You could, of course, have me assassinated and forge my will to bequeath my Music app unto you. I'd say that these days, that's pretty much your only viable option.
+
+Or...you could simply plug your app into mine. Help yourself, I don't mind the extra traffic you'll bring me. 
+
+Your first-cut Playlist model could simply be a list of Tracks from my app. All the functionality of Tracks, Artists and Albums will still be present in your app, courtesy of my app. When I add functionality to my app, your app will gain that functionality immediately.
+
+Your first remix app may only take you a few minutes to make. The key is to find the right bowtie, and that's up to you as an artist, not a programmer.
+
+Remixes are great, but your juices can't be contained in such a small vessel, so on to Reactors.
+
+Reactors:
+
+Let's say someone (like me) made an app that helps people keep track of their fitness. I let people track Runs, Weightlifting, Extreme Typing, etc.
+Now someone (like you) has an idea for an app that monitors a person's calorie intake and expendature. You (rightly) think that no one wants to enter the same data 10 times into 10 apps. When they enter a Run in the Fitness app, they probably don't want to go to their "To Calories or Not to Calories" app (you should really reconsider that title btw), and enter that Run in again.
+
+You already had me assassinated twice but my Fitness app just doesn't know when to give up, so...
+You simply plug your app into mine. You make a little Trigger, that listens to when a person makes a Run or a Weightlift or an Exteme Typing entry, and converts it to a Calorie, via high tech known to the hacker elite as "copy and paste."
+Encouraged by your success, you write another little Trigger, that listens to when a person makes a Meal, Snack or a Binge entry in the Foodie app, and convert those to Calorie entries too.
+Now if someone has all of our apps installed, they never need to enter anything twice. They'll enter their Runs and their Snacks and your app will do all the work for them and they'll be eternally grateful...for approximately five seconds, and then take your awesomeness for granted.
