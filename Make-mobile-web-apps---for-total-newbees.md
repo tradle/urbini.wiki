@@ -18,7 +18,7 @@ You now see in front of you your first app. Give it a good name fitting an accom
 
 ### Examine your app
 Each app has several key components:
-1. **Classes**.
+1. **Models**. Remember, these are your main concepts, like orders, payments, etc. Each model has properties, like a Person has first name, last name, age, height. Now pay attention. First and last name are strings, age is integer and height is float (can contain integers with fractions). These are simple, that is why they are called primitive props. The more interesting props point to other models, forming links between web resources. E.g. Person's property 'city of birth' points to River Edge, which is not a string, it is a City. City is a model and is has its own properties. Now give yourself a pat on the back, as you have just learned the coolest things that you will using a lot later. Props like 'city of birth', otherwise called the resource props, form the very fabric of the mobile Web. 
 2. **Templates**.
 3. **Views**.
 4. **Menu**.
