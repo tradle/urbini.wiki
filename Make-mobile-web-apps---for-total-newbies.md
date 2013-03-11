@@ -56,10 +56,9 @@ Toasters are awesome, but how cool would it be if every time your toast popped o
 
 Let's say someone (like me) made an app that helps people keep track of their fitness. I let people track Runs, Weightlifting, Extreme Typing, etc.
 
-Now someone (like you) has an idea for an app that monitors a person's calorie intake and expendature. You (rightly) think that no one wants to enter the same data 10 times into 10 apps. It's really fun but it's really not. When they enter a Run in the Fitness app, they probably don't want to go to their "To Calories or Not to Calories" app (you should really reconsider that title btw), and enter that Run in again.
+Now someone (like you) has an idea for an app that monitors a person's calorie intake and expendature. You (rightly) think that no one wants to enter the same data 10 times into 10 apps. It's really fun but it's really not. When they enter a Run in the Fitness app, they probably don't want to go to their "To Eat or Not to Eat" app, and enter that Run in again.
 
-You already had me assassinated twice but my Fitness app just doesn't know when to give up, so...
-You simply plug your app into mine. You make a little Trigger, that listens to when a person makes a Run or a Weightlift or an Exteme Typing entry, and converts it to a Calorie, via high tech known to the hacker elite as "copy and paste."
+You simply plug your app into mine. You make a little Trigger, that listens to when a person makes a Run or a Weightlift, and converts it to a Calorie, via high tech known to the hacker elite as "copy and paste."
 
 Encouraged by your success, you write another little Trigger, that listens to when a person makes a Meal, Snack or a Binge entry in the Foodie app, and convert those to Calorie entries too.
 
