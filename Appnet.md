@@ -10,6 +10,8 @@ There are several ways for apps to communicate today. There is IFTTT, and Zapier
 
 3. Appnet Urbini is client-centric. Unlike IFTTT and Zapier, and like most mashups, inter-app communications in Urbini happen on the client. Unlike mashups Urbini unifies all communications around a local, client-side database. 
 
-4. Appnet automation. The coolest thing about data-centric vs api-centric comms is that now automation becomes possible. That means Urbini provides UI generation for all the data, allows to define triggers and other types of inter-app scripts, supports push notifications on data changes, etc.
+4. Appnet automation. The coolest thing about data-centric vs api-centric comms is that now automation becomes possible. That means Urbini provides UI (backbone views with client-side templates) for all the data, allows to define triggers and other types of inter-app scripts, supports push notifications, etc. 
 
-4. Urbini is open source. But you already know that, silly.
+5. Appnet dev. Generic Urbien Views and templates can be cloned and customized. In fact the whole app can be forked Github-style. Look at the Edit App menu for 'fork me', and the right-side menu (in top navbar on any resource view) for cloning templates and views.
+
+6. Urbini is open source. But you already know that, silly.
