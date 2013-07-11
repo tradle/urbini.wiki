@@ -8,7 +8,7 @@ There are several ways for apps to communicate today. There is IFTTT, and Zapier
 
 2. Urbini is not limited to point-to-point app communications. Zapier [describes itself as Unix pipes] (https://zapier.com/developer/). Urbini is not pipes, it is a graph. Why does it matter? Because now you can write an app that draws data from many other apps as if it was one database. Wait, no ifs, it is one database, on user's machine.
 
-3. Urbini is client-centric. Unlike IFTTT and Zapier, and like most mashups, inter-app communications in Urbini happen on the client. Unlike mashups Urbini unifies all communications around a local, client-side database. 
+3. Urbini is client-centric. Unlike IFTTT and Zapier, and like most mashups, inter-app communications in Urbini happen on the client. Unlike mashups, which require writing a glue code, Urbini unifies all communications around a local, client-side database. 
 
 4. Appnet automation. The coolest thing about data-centric vs api-centric comms is that now automation becomes possible. That means Urbini provides UI (backbone views with client-side templates) for all the data, allows to define triggers and other types of inter-app scripts, supports push notifications, etc. 
 
