@@ -4,7 +4,7 @@ Head to an [Urbini readme] (https://github.com/urbien/urbini/blob/master/README.
 ## Appnet intro
 There are several ways for apps to communicate today. There is IFTTT, and Zapier, and there is mashups. How is Urbini different?
 
-1. Urbini is open. Anyone can write an Urbini adapter to any existing Web API. Check out those we wrote already. Once an Urbini JS adapter to app's WebAPI is created, any app (with the permission from the user) can access other app's data in a uniform way [as Backbonejs models]. 
+1. Urbini is open. Anyone can write an Urbini adapter to any existing Web API. Check out those we wrote already (link coming up). Once an Urbini JS adapter to app's WebAPI is created, any app (with the permission from the user) can access other app's data in a uniform way [as Backbonejs models]. 
 
 2. Urbini is not limited to point-to-point app communications of IFTTT. Urbien is not [pipes, like Zapier] (https://zapier.com/developer/), it is a graph. Why does it matter? Because now you can write an app that draws data from many other apps as if it was one database. Wait, no ifs, it is one database, on user's machine.
 
