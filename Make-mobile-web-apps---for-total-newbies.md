@@ -1,3 +1,4 @@
+Note: the details of connecting apps described in this article have changed, better doc is in works
 ## Inception
 You have an idea for a new Facebook, you see the mobile app economy creating 500K jobs and becoming a $30B industry overnight, you suddenly feel your inner Zuck rising, but you gulp up another Prozac and do, well ... nothing great. Despair not. I will show you how to use a breakthrough new system called Urbien to create a professional mobile app using just the browser, and .. launch it for free, you heard it. All you need to learn is how to make models. Models are a hackerspeak for common concepts, like Music, Tracks, Albums. In this course you will learn how to formally describe 'an Order for a Track placed to a Band by a Person at a Place' which makes for a full featured e-commerce app, built in 20 lines.
 
