@@ -1,3 +1,2 @@
-Urbini, made by Urbien is its gift to the world of mobile web apps. If you are a netizen of that world, read on. 
-
-Or rather head to a course - [how to make mobile web apps](https://github.com/urbien/urbini/wiki/Make-mobile-web-apps---for-total-newbies).
+Urbini, developed by Urbien is a foundation on which we build all our mobile web apps. And so can you! 
+All apps build on urbini are ready to participate in the [appnet](https://github.com/urbien/urbini/wiki/Appnet). Appnet allows web and native apps to form one network, providing native app has a WebAPI. You need to write an adapter in JavaScript to each WebAPI to make uniform communications possible. The document on how to write such adapter is upcoming.
